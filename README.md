@@ -30,7 +30,7 @@ semester in which they were set, because they changed from year to year.
 security-assessment-and-evaluation/
 ├── course-handout.pdf          Syllabus, CLOs, weekly plan, grading policy
 ├── lectures/                   14 lecture decks (PDF)
-├── labs/                       5 hands-on lab worksheets (PDF)
+├── labs/                       Lab manual (14 experiments) + 5 hands-on worksheets (PDF)
 ├── assignments/
 │   ├── spring-2024/
 │   ├── spring-2025/
@@ -84,9 +84,15 @@ The decks follow the penetration-testing lifecycle used throughout the course.
 
 ## Labs
 
-Hands-on worksheets I wrote for the lab sessions. They are designed to run against local,
-deliberately vulnerable virtual machines (Metasploitable 2, a Windows XP VM, and purpose-built
-CTF targets) inside an isolated lab network.
+**[`labs/lab-manual.pdf`](labs/lab-manual.pdf)** is the complete course lab manual (68 pages,
+14 experiments) — the primary hands-on document, covering Kali Linux, footprinting and
+reconnaissance, scanning, enumeration, vulnerability assessment, Windows exploitation,
+privilege escalation, password cracking, and web attacks (DVWA). It was prepared by the lab
+engineers under my supervision; it draws on third-party lab courseware (see the licence note).
+
+Alongside the manual, the following standalone worksheets go deeper on specific sessions. They
+are designed to run against local, deliberately vulnerable virtual machines (Metasploitable 2,
+a Windows XP VM, and purpose-built CTF targets) inside an isolated lab network.
 
 | # | Lab | Focus |
 |---|-----|-------|
@@ -171,8 +177,8 @@ To keep the repository appropriate for public release, the following are intenti
 - Answer keys, model solutions, and instructor marking material for assignments and quizzes.
 - All student submissions, grades, marks sheets, rosters, and any personally identifying data.
 - Internal continuous-quality-improvement (CQI) remedial assignments.
-- The lab manuals and some lab worksheets that were authored by lab engineers and/or reproduce
-  third-party commercial courseware verbatim.
+- Older/superseded lab documents and supplementary worksheets that reproduce third-party
+  commercial courseware verbatim (the current lab manual is included; see the licence note).
 - Virtual-machine images, reference books, and vendor/commercial training material (e.g. OSCP,
   SANS, and other third-party resources) used only as background references.
 - Private invite/download links, target sheets, and any credentials.
@@ -184,12 +190,14 @@ quiz questions I wrote — is licensed under
 [**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**](LICENSE).
 You may share and adapt it for non-commercial purposes with attribution.
 
-Some lecture slides and the *Linux for Hackers* lab deck include figures, screenshots,
-command output, and concepts drawn from third parties — among them EC-Council (CEH), Hack The
-Box Academy, OWASP / DVWA, TryHackMe, the OSCP/PWK syllabus, and various tool vendors. **The
-CC BY-NC licence covers my own authored content only; it does not extend to third-party
-material**, which remains the property of its respective owners and is included here for
-educational illustration under fair-use/fair-dealing principles. If you reuse this material,
+The lab manual was prepared by the lab engineers (Lab Engr. Hafiza Fareeha Jabeen and Lab
+Engr. Arfeen Zahra) under my supervision, and is included here with permission. Some lecture
+slides, the lab manual, and the *Linux for Hackers* lab deck include figures, screenshots,
+lab exercises, command output, and concepts drawn from third parties — among them EC-Council
+(CEH), Hack The Box Academy, OWASP / DVWA, TryHackMe, the OSCP/PWK syllabus, and various tool
+vendors. **The CC BY-NC licence covers our own authored content only; it does not extend to
+third-party material**, which remains the property of its respective owners and is included here
+for educational illustration under fair-use/fair-dealing principles. If you reuse this material,
 please re-verify and attribute any third-party content independently.
 
 Suggested attribution:
