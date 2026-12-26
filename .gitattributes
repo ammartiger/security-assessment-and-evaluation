@@ -1,0 +1,2 @@
+# Keep quiz practice files byte-for-byte
+quizzes/*/files/* -text
