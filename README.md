@@ -22,6 +22,11 @@ semester in which they were set, because they changed from year to year.
 | **Instructor** | Ammar Hassan · ammar.hassan@mcs.nust.edu.pk |
 | **Licence** | [CC BY-NC 4.0](LICENSE) (see notes on third-party material below) |
 
+**[📄 Course handout](course-handout.pdf)** — syllabus, CLOs, weekly plan and grading policy.
+
+> **Tip:** every lecture, lab, assignment and quiz below is a clickable link — click to open or
+> download the PDF.
+
 ---
 
 ## Contents
@@ -67,20 +72,20 @@ The decks follow the penetration-testing lifecycle used throughout the course.
 
 | # | Lecture | Topics |
 |---|---------|--------|
-| 01 | Introduction | Security assessment and pentesting methodology, engagement types, scoping, the cyber kill chain |
-| 02 | Reconnaissance and Footprinting | Passive/active recon, OSINT, search engines, DNS/WHOIS, Shodan/Censys, people and org footprinting |
-| 03 | Staying Anonymous | MAC and IP spoofing, proxies, VPNs, Tor, operational anonymity |
-| 04 | Scanning Networks | Host discovery, port and service scanning, OS fingerprinting with Nmap/Zenmap |
-| 05 | Enumeration | NetBIOS, SMB, SNMP, LDAP, NFS, SMTP, DNS enumeration |
-| 06 | Vulnerability Assessment | CWE/CVE/NVD, Nessus and OpenVAS, interpreting scanner output |
-| 07 | System Hacking | Gaining access, exploitation with Metasploit, post-exploitation basics |
-| 08 | Password Attacks | Hashing, access control, offline and online cracking (John, Hashcat, Hydra) |
-| 09 | Software Hacking — Buffer Overflow | Memory layout, stack-based buffer overflows, exploit development fundamentals |
-| 10 | Web Application Hacking | OWASP Top 10, SQL injection, XSS, CSRF, file inclusion/upload, DVWA |
-| 11 | Linux Privilege Escalation | Enumeration, SUID/sudo, cron, kernel and service misconfigurations |
-| 12 | Active Directory Basics | AD structure, enumeration, common attack paths |
-| 13 | Security Operations Centre (SOC) | Blue-team perspective, monitoring, detection, incident response |
-| 14 | Introduction to Wi-Fi Hacking | 802.11 security, WPA handshake capture and cracking, wireless recon |
+| 01 | [Introduction](lectures/lecture-01-introduction.pdf) | Security assessment and pentesting methodology, engagement types, scoping, the cyber kill chain |
+| 02 | [Reconnaissance and Footprinting](lectures/lecture-02-reconnaissance-and-footprinting.pdf) | Passive/active recon, OSINT, search engines, DNS/WHOIS, Shodan/Censys, people and org footprinting |
+| 03 | [Staying Anonymous](lectures/lecture-03-staying-anonymous.pdf) | MAC and IP spoofing, proxies, VPNs, Tor, operational anonymity |
+| 04 | [Scanning Networks](lectures/lecture-04-scanning-networks.pdf) | Host discovery, port and service scanning, OS fingerprinting with Nmap/Zenmap |
+| 05 | [Enumeration](lectures/lecture-05-enumeration.pdf) | NetBIOS, SMB, SNMP, LDAP, NFS, SMTP, DNS enumeration |
+| 06 | [Vulnerability Assessment](lectures/lecture-06-vulnerability-assessment.pdf) | CWE/CVE/NVD, Nessus and OpenVAS, interpreting scanner output |
+| 07 | [System Hacking](lectures/lecture-07-system-hacking.pdf) | Gaining access, exploitation with Metasploit, post-exploitation basics |
+| 08 | [Password Attacks](lectures/lecture-08-password-attacks.pdf) | Hashing, access control, offline and online cracking (John, Hashcat, Hydra) |
+| 09 | [Software Hacking — Buffer Overflow](lectures/lecture-09-software-hacking-buffer-overflow.pdf) | Memory layout, stack-based buffer overflows, exploit development fundamentals |
+| 10 | [Web Application Hacking](lectures/lecture-10-web-application-hacking.pdf) | OWASP Top 10, SQL injection, XSS, CSRF, file inclusion/upload, DVWA |
+| 11 | [Linux Privilege Escalation](lectures/lecture-11-linux-privilege-escalation.pdf) | Enumeration, SUID/sudo, cron, kernel and service misconfigurations |
+| 12 | [Active Directory Basics](lectures/lecture-12-active-directory-basics.pdf) | AD structure, enumeration, common attack paths |
+| 13 | [Security Operations Centre (SOC)](lectures/lecture-13-security-operations-center.pdf) | Blue-team perspective, monitoring, detection, incident response |
+| 14 | [Introduction to Wi-Fi Hacking](lectures/lecture-14-introduction-to-wifi-hacking.pdf) | 802.11 security, WPA handshake capture and cracking, wireless recon |
 
 ## Labs
 
@@ -96,48 +101,54 @@ a Windows XP VM, and purpose-built CTF targets) inside an isolated lab network.
 
 | # | Lab | Focus |
 |---|-----|-------|
-| 01 | Linux for Hackers | Practical Linux for offensive security — the shell, filesystem, and core tooling |
-| 02 | Vulnerability Assessment (Metasploitable) | Nmap vulnerability scripts, Nessus/OpenVAS, exploiting the vsftpd 2.3.4 backdoor |
-| 03 | Exploit Windows XP with Metasploit | msfconsole fundamentals and a guided Windows exploitation walkthrough |
-| 04 | Linux Privilege Escalation (Tomcat) | Enumerating and exploiting an Apache Tomcat host, then escalating privileges |
-| 05 | Final CTF Lab | An open-ended, flag-based assessment of a vulnerable server with a full report deliverable |
+| 01 | [Linux for Hackers](labs/lab-01-linux-for-hackers.pdf) | Practical Linux for offensive security — the shell, filesystem, and core tooling |
+| 02 | [Vulnerability Assessment (Metasploitable)](labs/lab-02-vulnerability-assessment-metasploitable.pdf) | Nmap vulnerability scripts, Nessus/OpenVAS, exploiting the vsftpd 2.3.4 backdoor |
+| 03 | [Exploit Windows XP with Metasploit](labs/lab-03-exploit-windows-xp-with-metasploit.pdf) | msfconsole fundamentals and a guided Windows exploitation walkthrough |
+| 04 | [Linux Privilege Escalation (Tomcat)](labs/lab-04-linux-privilege-escalation-tomcat.pdf) | Enumerating and exploiting an Apache Tomcat host, then escalating privileges |
+| 05 | [Final CTF Lab](labs/lab-05-final-ctf-lab.pdf) | An open-ended, flag-based assessment of a vulnerable server with a full report deliverable |
 
 ## Assignments
 
 Organised by semester, since the assignments were revised each year.
 
 **Spring 2024**
-- **Assignment 1 — OSINT and Reconnaissance:** footprint a chosen target organisation using OSINT techniques.
-- **Assignment 2 — Anonymity, MAC and VPN:** MAC spoofing and randomisation, building a cloud VPN, SSH tunnelling.
-- **Assignment 3 — DVWA Web Exploitation:** exploit brute-force, CSRF, file inclusion, SQLi, XSS, and file upload on DVWA; `ffuf` directory/VHOST discovery.
-- **Complex Engineering Problem (CEP):** a full penetration test of a bug-bounty target with a professional report.
+- **[Assignment 1 — OSINT and Reconnaissance](assignments/spring-2024/assignment-1-osint-and-reconnaissance.pdf):** footprint a chosen target organisation using OSINT techniques.
+- **[Assignment 2 — Anonymity, MAC and VPN](assignments/spring-2024/assignment-2-anonymity-mac-and-vpn.pdf):** MAC spoofing and randomisation, building a cloud VPN, SSH tunnelling.
+- **[Assignment 3 — DVWA Web Exploitation](assignments/spring-2024/assignment-3-dvwa-web-exploitation.pdf):** exploit brute-force, CSRF, file inclusion, SQLi, XSS, and file upload on DVWA; `ffuf` directory/VHOST discovery.
+- **[Complex Engineering Problem (CEP)](assignments/spring-2024/complex-engineering-problem.pdf):** a full penetration test of a bug-bounty target with a professional report.
 
 **Spring 2025**
-- **Assignment 1 — OSINT and Reconnaissance:** footprinting a target (as 2024, updated dates).
-- **Assignment 2 — Phishing and Browser Exploitation:** SET + BeEF against a self-hosted cloned site on a free domain.
-- **Assignment 3 — Email Spoofing and DNS Security:** analyse SPF/DKIM/DMARC posture of Pakistani domains and test spoofing (group work).
-- **Complex Engineering Problem (CEP):** penetration test of a bug-bounty target with a report.
+- **[Assignment 1 — OSINT and Reconnaissance](assignments/spring-2025/assignment-1-osint-and-reconnaissance.pdf):** footprinting a target (as 2024, updated dates).
+- **[Assignment 2 — Phishing and Browser Exploitation](assignments/spring-2025/assignment-2-phishing-and-browser-exploitation.pdf):** SET + BeEF against a self-hosted cloned site on a free domain.
+- **[Assignment 3 — Email Spoofing and DNS Security](assignments/spring-2025/assignment-3-email-spoofing-and-dns-security.pdf):** analyse SPF/DKIM/DMARC posture of Pakistani domains and test spoofing (group work).
+- **[Complex Engineering Problem (CEP)](assignments/spring-2025/complex-engineering-problem.pdf):** penetration test of a bug-bounty target with a report.
 
 **Spring 2026**
-- **Assignment 1 — Vulnerability Analysis and OSINT:** research a disclosed CVE and apply recon/OSINT and privacy-defence analysis.
-- **Assignment 2 — DVWA and ffuf:** DVWA exploitation plus the TryHackMe `ffuf` room.
-- **Assignment 3 — Agentic OSINT Workflows:** compare an autonomous agent framework against conversational LLMs for intelligence gathering.
-- **Complex Engineering Problem (CEP):** penetration test of a bug-bounty target, extended with an autonomous-agent assessment phase.
+- **[Assignment 1 — Vulnerability Analysis and OSINT](assignments/spring-2026/assignment-1-vulnerability-analysis-and-osint.pdf):** research a disclosed CVE and apply recon/OSINT and privacy-defence analysis.
+- **[Assignment 2 — DVWA and ffuf](assignments/spring-2026/assignment-2-dvwa-and-ffuf.pdf):** DVWA exploitation plus the TryHackMe `ffuf` room.
+- **[Assignment 3 — Agentic OSINT Workflows](assignments/spring-2026/assignment-3-agentic-osint-workflows.pdf):** compare an autonomous agent framework against conversational LLMs for intelligence gathering.
+- **[Complex Engineering Problem (CEP)](assignments/spring-2026/complex-engineering-problem.pdf):** penetration test of a bug-bounty target, extended with an autonomous-agent assessment phase.
 
 ## Quizzes
 
-**Spring 2024** — Quiz 1 (OSINT), Quiz 2 (MAC randomisation), Quiz 3 (penetration-testing two provided VMs).
+**Spring 2024** — [Quiz 1 (OSINT)](quizzes/spring-2024/quiz-1-osint.pdf),
+[Quiz 2 (MAC randomisation)](quizzes/spring-2024/quiz-2-mac-randomization.pdf),
+[Quiz 3 (penetration-testing two provided VMs)](quizzes/spring-2024/quiz-3-penetration-testing-vms.pdf).
 
-**Spring 2025** — Quiz 1 (OSINT) and a make-up OSINT quiz, a penetration-testing VM quiz, and a
-password-cracking quiz. The password-cracking quiz ships with two practice hash files in
+**Spring 2025** — [Quiz 1 (OSINT)](quizzes/spring-2025/quiz-1-osint.pdf) and a
+[make-up OSINT quiz](quizzes/spring-2025/quiz-1-makeup-osint.pdf), a
+[penetration-testing VM quiz](quizzes/spring-2025/quiz-penetration-testing-vms.pdf), and a
+[password-cracking quiz](quizzes/spring-2025/quiz-password-cracking.pdf). The password-cracking quiz
+ships with two practice hash files in
 [`quizzes/spring-2025/files/`](quizzes/spring-2025/files) — identify the algorithms and crack what you can.
 
-**Spring 2026** — Quiz 1 (OSINT + TryHackMe Blue), Quiz 2 (CSRF tokens and brute-force defences on DVWA),
-Quiz 3 (manual vs. agentic testing + a TryHackMe machine).
+**Spring 2026** — [Quiz 1 (OSINT + TryHackMe Blue)](quizzes/spring-2026/quiz-1-osint-and-tryhackme.pdf),
+[Quiz 2 (CSRF tokens and brute-force defences on DVWA)](quizzes/spring-2026/quiz-2-csrf-and-brute-forcing.pdf),
+[Quiz 3 (manual vs. agentic testing + a TryHackMe machine)](quizzes/spring-2026/quiz-3-manual-vs-agentic-testing.pdf).
 
 ## Suggested study path
 
-1. Read the **course handout** for the syllabus and grading.
+1. Read the **[course handout](course-handout.pdf)** for the syllabus and grading.
 2. Work through the **lectures** in order (01 → 14) — they follow the pentest lifecycle.
 3. After each block of lectures, do the matching **lab** on isolated VMs.
 4. Use the **assignments and quizzes** to test yourself; the CEP ties everything together into one engagement.
